@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Amirreza 👋
 
-<!--
-**amirreza2007es/amirreza2007es** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building modern, responsive and high-performance websites.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Design
+- UI Development
+- Git & GitHub
+
+## Featured Projects
+
+### Corporate Business Website
+Modern corporate landing page built with HTML, CSS and JavaScript.
+
+### AI SaaS Landing Page
+Modern SaaS landing page with responsive layout and clean UI.
+
+## Currently
+
+- Building portfolio projects
+- Looking for freelance opportunities
+- Continuously improving frontend development skills
+
+## Contact
+
+LinkedIn:
+https://www.linkedin.com/in/amir-eslami-a96337ba
