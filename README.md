@@ -10,6 +10,10 @@ Frontend Developer focused on building modern, responsive and high-performance w
 - Responsive Design
 - UI Development
 - Git & GitHub
+- python
+- Django
+- SQLite
+- SQL server
 
 ## Featured Projects
 
